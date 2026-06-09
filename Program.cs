@@ -1,11 +1,47 @@
 ﻿using System.Security.Cryptography;
+using Microsoft.IdentityModel.Tokens;
+using System.Text.Json;
 
 using var rsa = RSA.Create(2048);
 
-var privateKey = rsa.ExportRSAPrivateKeyPem();
-var publicKey = rsa.ExportRSAPublicKeyPem();
+// Load your existing private key
+rsa.ImportFromPem(File.ReadAllText("private.pem"));
 
-File.WriteAllText("private.pem", privateKey);
-File.WriteAllText("public.pem", publicKey);
+var rsaKey = new RsaSecurityKey(rsa)
+{
+    KeyId = Guid.NewGuid().ToString("N")
+};
 
-Console.WriteLine("RSA keys generated successfully!");
+var parameters = rsa.ExportParameters(false);
+
+string Base64Url(byte[] input)
+{
+    return Base64UrlEncoder.Encode(input);
+}
+
+var jwk = new
+{
+    keys = new[]
+    {
+        new
+        {
+            kty = "RSA",
+            use = "sig",
+            alg = "RS384",
+            kid = rsaKey.KeyId,
+            n = Base64Url(parameters.Modulus),
+            e = Base64Url(parameters.Exponent)
+        }
+    }
+};
+
+var json = JsonSerializer.Serialize(jwk,
+    new JsonSerializerOptions
+    {
+        WriteIndented = true
+    });
+
+File.WriteAllText("jwks.json", json);
+
+Console.WriteLine("jwks.json generated successfully!");
+Console.WriteLine(rsaKey.KeyId);

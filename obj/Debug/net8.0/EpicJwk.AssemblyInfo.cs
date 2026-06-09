@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EpicJwk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b29ae66a0e5e06ded83412e9b6e1bac9668bbdc")]
 [assembly: System.Reflection.AssemblyProductAttribute("EpicJwk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EpicJwk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

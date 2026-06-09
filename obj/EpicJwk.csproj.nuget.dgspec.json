@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aravi\\EpicJwk\\EpicJwk.csproj": {}
+    "C:\\Users\\aravi\\New folder\\EpicJwk.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aravi\\EpicJwk\\EpicJwk.csproj": {
+    "C:\\Users\\aravi\\New folder\\EpicJwk.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aravi\\EpicJwk\\EpicJwk.csproj",
+        "projectUniqueName": "C:\\Users\\aravi\\New folder\\EpicJwk.csproj",
         "projectName": "EpicJwk",
-        "projectPath": "C:\\Users\\aravi\\EpicJwk\\EpicJwk.csproj",
+        "projectPath": "C:\\Users\\aravi\\New folder\\EpicJwk.csproj",
         "packagesPath": "C:\\Users\\aravi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aravi\\EpicJwk\\obj\\",
+        "outputPath": "C:\\Users\\aravi\\New folder\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -49,6 +49,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.IdentityModel.JsonWebTokens": {
+              "target": "Package",
+              "version": "[8.19.1, )"
+            },
             "Microsoft.IdentityModel.Tokens": {
               "target": "Package",
               "version": "[8.19.1, )"

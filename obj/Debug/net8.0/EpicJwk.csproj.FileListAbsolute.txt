@@ -21,3 +21,28 @@ C:\Users\aravi\EpicJwk\obj\Debug\net8.0\refint\EpicJwk.dll
 C:\Users\aravi\EpicJwk\obj\Debug\net8.0\EpicJwk.pdb
 C:\Users\aravi\EpicJwk\obj\Debug\net8.0\EpicJwk.genruntimeconfig.cache
 C:\Users\aravi\EpicJwk\obj\Debug\net8.0\ref\EpicJwk.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\EpicJwk.exe
+C:\Users\aravi\New folder\bin\Debug\net8.0\EpicJwk.deps.json
+C:\Users\aravi\New folder\bin\Debug\net8.0\EpicJwk.runtimeconfig.json
+C:\Users\aravi\New folder\bin\Debug\net8.0\EpicJwk.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\EpicJwk.pdb
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\aravi\New folder\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.csproj.AssemblyReference.cache
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.AssemblyInfoInputs.cache
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.AssemblyInfo.cs
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.csproj.CoreCompileInputs.cache
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.sourcelink.json
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.csproj.Up2Date
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.dll
+C:\Users\aravi\New folder\obj\Debug\net8.0\refint\EpicJwk.dll
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.pdb
+C:\Users\aravi\New folder\obj\Debug\net8.0\EpicJwk.genruntimeconfig.cache
+C:\Users\aravi\New folder\obj\Debug\net8.0\ref\EpicJwk.dll
